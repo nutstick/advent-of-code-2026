@@ -1,0 +1,13 @@
+{
+  "name": "advent-of-code-2026",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^26.6.12"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
